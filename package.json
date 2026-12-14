@@ -1,0 +1,8 @@
+{
+  "name": "thanh-trung-plus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private video library with shared password and large-file uploads",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2", "express-session": "^1.18.1", "helmet": "^8.0.0", "multer": "^2.0.0"}
+}
